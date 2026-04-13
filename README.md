@@ -57,12 +57,12 @@ Logic2PLC introduces a strict, IR-driven pipeline:
 
 ```mermaid
 graph LR
-    NL[Natural Language] --> LLM[LLM Generator]
-    LLM --> IR[Structured IR (JSON)]
-    IR --> VAL[Validator]
-    VAL --> COMP[Deterministic Compiler]
-    COMP --> ST[IEC 61131-3 ST]
-    COMP --> FLOW[Flowchart]
+    NL["Natural Language"] --> LLM["LLM Generator"]
+    LLM --> IR["Structured IR (JSON)"]
+    IR --> VAL["Validator"]
+    VAL --> COMP["Deterministic Compiler"]
+    COMP --> ST["IEC 61131-3 ST"]
+    COMP --> FLOW["Flowchart"]
 ```
 
 ---
