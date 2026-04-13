@@ -1,0 +1,1292 @@
+[
+  {
+    "case_id": "simple_01",
+    "category": "simple",
+    "input": "Turn motor on when temperature > 45",
+    "expected_variables": [
+      "Temperature",
+      "Motor"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 45
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": false
+    }
+  },
+  {
+    "case_id": "simple_02",
+    "category": "simple",
+    "input": "Turn pump on when pressure < 27",
+    "expected_variables": [
+      "Pressure",
+      "Pump"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Pressure",
+        "op": "LT",
+        "value": 27
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": false
+    }
+  },
+  {
+    "case_id": "simple_03",
+    "category": "simple",
+    "input": "Turn valve on when temperature > 49",
+    "expected_variables": [
+      "Temperature",
+      "Valve"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 49
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": false
+    }
+  },
+  {
+    "case_id": "simple_04",
+    "category": "simple",
+    "input": "Turn motor on when pressure < 25",
+    "expected_variables": [
+      "Pressure",
+      "Motor"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Pressure",
+        "op": "LT",
+        "value": 25
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": false
+    }
+  },
+  {
+    "case_id": "simple_05",
+    "category": "simple",
+    "input": "Turn pump on when temperature > 53",
+    "expected_variables": [
+      "Temperature",
+      "Pump"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 53
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": false
+    }
+  },
+  {
+    "case_id": "simple_06",
+    "category": "simple",
+    "input": "Turn valve on when pressure < 23",
+    "expected_variables": [
+      "Pressure",
+      "Valve"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Pressure",
+        "op": "LT",
+        "value": 23
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": false
+    }
+  },
+  {
+    "case_id": "simple_07",
+    "category": "simple",
+    "input": "Turn motor on when temperature > 57",
+    "expected_variables": [
+      "Temperature",
+      "Motor"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 57
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": false
+    }
+  },
+  {
+    "case_id": "simple_08",
+    "category": "simple",
+    "input": "Turn pump on when pressure < 21",
+    "expected_variables": [
+      "Pressure",
+      "Pump"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Pressure",
+        "op": "LT",
+        "value": 21
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": false
+    }
+  },
+  {
+    "case_id": "simple_09",
+    "category": "simple",
+    "input": "Turn valve on when temperature > 61",
+    "expected_variables": [
+      "Temperature",
+      "Valve"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 61
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": false
+    }
+  },
+  {
+    "case_id": "simple_10",
+    "category": "simple",
+    "input": "Turn motor on when pressure < 19",
+    "expected_variables": [
+      "Pressure",
+      "Motor"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Pressure",
+        "op": "LT",
+        "value": 19
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": false
+    }
+  },
+  {
+    "case_id": "multi_condition_01",
+    "category": "multi_condition",
+    "input": "Start motor when temperature > 55 and pressure < 30",
+    "expected_variables": [
+      "Temperature",
+      "Pressure",
+      "Motor"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 55
+      },
+      {
+        "var": "Pressure",
+        "op": "LT",
+        "value": 30
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": false
+    }
+  },
+  {
+    "case_id": "multi_condition_02",
+    "category": "multi_condition",
+    "input": "Start pump when temperature > 56 and pressure < 29",
+    "expected_variables": [
+      "Temperature",
+      "Pressure",
+      "Pump"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 56
+      },
+      {
+        "var": "Pressure",
+        "op": "LT",
+        "value": 29
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": false
+    }
+  },
+  {
+    "case_id": "multi_condition_03",
+    "category": "multi_condition",
+    "input": "Start valve when temperature > 57 and pressure < 28",
+    "expected_variables": [
+      "Temperature",
+      "Pressure",
+      "Valve"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 57
+      },
+      {
+        "var": "Pressure",
+        "op": "LT",
+        "value": 28
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": false
+    }
+  },
+  {
+    "case_id": "multi_condition_04",
+    "category": "multi_condition",
+    "input": "Start motor when temperature > 58 and pressure < 27",
+    "expected_variables": [
+      "Temperature",
+      "Pressure",
+      "Motor"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 58
+      },
+      {
+        "var": "Pressure",
+        "op": "LT",
+        "value": 27
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": false
+    }
+  },
+  {
+    "case_id": "multi_condition_05",
+    "category": "multi_condition",
+    "input": "Start pump when temperature > 59 and pressure < 26",
+    "expected_variables": [
+      "Temperature",
+      "Pressure",
+      "Pump"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 59
+      },
+      {
+        "var": "Pressure",
+        "op": "LT",
+        "value": 26
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": false
+    }
+  },
+  {
+    "case_id": "multi_condition_06",
+    "category": "multi_condition",
+    "input": "Start valve when temperature > 60 and pressure < 25",
+    "expected_variables": [
+      "Temperature",
+      "Pressure",
+      "Valve"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 60
+      },
+      {
+        "var": "Pressure",
+        "op": "LT",
+        "value": 25
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": false
+    }
+  },
+  {
+    "case_id": "multi_condition_07",
+    "category": "multi_condition",
+    "input": "Start motor when temperature > 61 and pressure < 24",
+    "expected_variables": [
+      "Temperature",
+      "Pressure",
+      "Motor"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 61
+      },
+      {
+        "var": "Pressure",
+        "op": "LT",
+        "value": 24
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": false
+    }
+  },
+  {
+    "case_id": "multi_condition_08",
+    "category": "multi_condition",
+    "input": "Start pump when temperature > 62 and pressure < 23",
+    "expected_variables": [
+      "Temperature",
+      "Pressure",
+      "Pump"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 62
+      },
+      {
+        "var": "Pressure",
+        "op": "LT",
+        "value": 23
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": false
+    }
+  },
+  {
+    "case_id": "multi_condition_09",
+    "category": "multi_condition",
+    "input": "Start valve when temperature > 63 and pressure < 22",
+    "expected_variables": [
+      "Temperature",
+      "Pressure",
+      "Valve"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 63
+      },
+      {
+        "var": "Pressure",
+        "op": "LT",
+        "value": 22
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": false
+    }
+  },
+  {
+    "case_id": "multi_condition_10",
+    "category": "multi_condition",
+    "input": "Start motor when temperature > 64 and pressure < 21",
+    "expected_variables": [
+      "Temperature",
+      "Pressure",
+      "Motor"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 64
+      },
+      {
+        "var": "Pressure",
+        "op": "LT",
+        "value": 21
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": false
+    }
+  },
+  {
+    "case_id": "hysteresis_01",
+    "category": "hysteresis",
+    "input": "Turn motor on when temperature < 40 and turn it off when temperature > 50",
+    "expected_variables": [
+      "Temperature",
+      "Motor"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "LT",
+        "value": 40
+      },
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 50
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "hysteresis_02",
+    "category": "hysteresis",
+    "input": "Turn pump on when temperature < 41 and turn it off when temperature > 51",
+    "expected_variables": [
+      "Temperature",
+      "Pump"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "LT",
+        "value": 41
+      },
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 51
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "hysteresis_03",
+    "category": "hysteresis",
+    "input": "Turn valve on when temperature < 42 and turn it off when temperature > 52",
+    "expected_variables": [
+      "Temperature",
+      "Valve"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "LT",
+        "value": 42
+      },
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 52
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "hysteresis_04",
+    "category": "hysteresis",
+    "input": "Turn motor on when temperature < 43 and turn it off when temperature > 53",
+    "expected_variables": [
+      "Temperature",
+      "Motor"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "LT",
+        "value": 43
+      },
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 53
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "hysteresis_05",
+    "category": "hysteresis",
+    "input": "Turn pump on when temperature < 44 and turn it off when temperature > 54",
+    "expected_variables": [
+      "Temperature",
+      "Pump"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "LT",
+        "value": 44
+      },
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 54
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "hysteresis_06",
+    "category": "hysteresis",
+    "input": "Turn valve on when temperature < 45 and turn it off when temperature > 55",
+    "expected_variables": [
+      "Temperature",
+      "Valve"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "LT",
+        "value": 45
+      },
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 55
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "hysteresis_07",
+    "category": "hysteresis",
+    "input": "Turn motor on when temperature < 46 and turn it off when temperature > 56",
+    "expected_variables": [
+      "Temperature",
+      "Motor"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "LT",
+        "value": 46
+      },
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 56
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "hysteresis_08",
+    "category": "hysteresis",
+    "input": "Turn pump on when temperature < 47 and turn it off when temperature > 57",
+    "expected_variables": [
+      "Temperature",
+      "Pump"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "LT",
+        "value": 47
+      },
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 57
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "hysteresis_09",
+    "category": "hysteresis",
+    "input": "Turn valve on when temperature < 48 and turn it off when temperature > 58",
+    "expected_variables": [
+      "Temperature",
+      "Valve"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "LT",
+        "value": 48
+      },
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 58
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "hysteresis_10",
+    "category": "hysteresis",
+    "input": "Turn motor on when temperature < 49 and turn it off when temperature > 59",
+    "expected_variables": [
+      "Temperature",
+      "Motor"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "LT",
+        "value": 49
+      },
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 59
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "safety_01",
+    "category": "safety",
+    "input": "Enable motor when temperature > 60 and pressure > 20, disable motor if emergency stop is true",
+    "expected_variables": [
+      "Temperature",
+      "Pressure",
+      "EmergencyStop",
+      "Motor"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 60
+      },
+      {
+        "var": "Pressure",
+        "op": "GT",
+        "value": 20
+      },
+      {
+        "var": "EmergencyStop",
+        "op": "EQ",
+        "value": true
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "safety_02",
+    "category": "safety",
+    "input": "Enable pump when temperature > 61 and pressure > 21, disable pump if emergency stop is true",
+    "expected_variables": [
+      "Temperature",
+      "Pressure",
+      "EmergencyStop",
+      "Pump"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 61
+      },
+      {
+        "var": "Pressure",
+        "op": "GT",
+        "value": 21
+      },
+      {
+        "var": "EmergencyStop",
+        "op": "EQ",
+        "value": true
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "safety_03",
+    "category": "safety",
+    "input": "Enable valve when temperature > 62 and pressure > 22, disable valve if emergency stop is true",
+    "expected_variables": [
+      "Temperature",
+      "Pressure",
+      "EmergencyStop",
+      "Valve"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 62
+      },
+      {
+        "var": "Pressure",
+        "op": "GT",
+        "value": 22
+      },
+      {
+        "var": "EmergencyStop",
+        "op": "EQ",
+        "value": true
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "safety_04",
+    "category": "safety",
+    "input": "Enable motor when temperature > 63 and pressure > 23, disable motor if emergency stop is true",
+    "expected_variables": [
+      "Temperature",
+      "Pressure",
+      "EmergencyStop",
+      "Motor"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 63
+      },
+      {
+        "var": "Pressure",
+        "op": "GT",
+        "value": 23
+      },
+      {
+        "var": "EmergencyStop",
+        "op": "EQ",
+        "value": true
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "safety_05",
+    "category": "safety",
+    "input": "Enable pump when temperature > 64 and pressure > 24, disable pump if emergency stop is true",
+    "expected_variables": [
+      "Temperature",
+      "Pressure",
+      "EmergencyStop",
+      "Pump"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 64
+      },
+      {
+        "var": "Pressure",
+        "op": "GT",
+        "value": 24
+      },
+      {
+        "var": "EmergencyStop",
+        "op": "EQ",
+        "value": true
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "safety_06",
+    "category": "safety",
+    "input": "Enable valve when temperature > 65 and pressure > 25, disable valve if emergency stop is true",
+    "expected_variables": [
+      "Temperature",
+      "Pressure",
+      "EmergencyStop",
+      "Valve"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 65
+      },
+      {
+        "var": "Pressure",
+        "op": "GT",
+        "value": 25
+      },
+      {
+        "var": "EmergencyStop",
+        "op": "EQ",
+        "value": true
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "safety_07",
+    "category": "safety",
+    "input": "Enable motor when temperature > 66 and pressure > 26, disable motor if emergency stop is true",
+    "expected_variables": [
+      "Temperature",
+      "Pressure",
+      "EmergencyStop",
+      "Motor"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 66
+      },
+      {
+        "var": "Pressure",
+        "op": "GT",
+        "value": 26
+      },
+      {
+        "var": "EmergencyStop",
+        "op": "EQ",
+        "value": true
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "safety_08",
+    "category": "safety",
+    "input": "Enable pump when temperature > 67 and pressure > 27, disable pump if emergency stop is true",
+    "expected_variables": [
+      "Temperature",
+      "Pressure",
+      "EmergencyStop",
+      "Pump"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 67
+      },
+      {
+        "var": "Pressure",
+        "op": "GT",
+        "value": 27
+      },
+      {
+        "var": "EmergencyStop",
+        "op": "EQ",
+        "value": true
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "safety_09",
+    "category": "safety",
+    "input": "Enable valve when temperature > 68 and pressure > 28, disable valve if emergency stop is true",
+    "expected_variables": [
+      "Temperature",
+      "Pressure",
+      "EmergencyStop",
+      "Valve"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 68
+      },
+      {
+        "var": "Pressure",
+        "op": "GT",
+        "value": 28
+      },
+      {
+        "var": "EmergencyStop",
+        "op": "EQ",
+        "value": true
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "safety_10",
+    "category": "safety",
+    "input": "Enable motor when temperature > 69 and pressure > 29, disable motor if emergency stop is true",
+    "expected_variables": [
+      "Temperature",
+      "Pressure",
+      "EmergencyStop",
+      "Motor"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Temperature",
+        "op": "GT",
+        "value": 69
+      },
+      {
+        "var": "Pressure",
+        "op": "GT",
+        "value": 29
+      },
+      {
+        "var": "EmergencyStop",
+        "op": "EQ",
+        "value": true
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "timers_01",
+    "category": "timers",
+    "input": "Start motor when pressure > 12 and stop motor when runtime > T#5m",
+    "expected_variables": [
+      "Pressure",
+      "RunTime",
+      "Motor"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Pressure",
+        "op": "GT",
+        "value": 12
+      },
+      {
+        "var": "RunTime",
+        "op": "GT",
+        "value": "T#5m"
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "timers_02",
+    "category": "timers",
+    "input": "Start pump when pressure > 13 and stop pump when runtime > T#6m",
+    "expected_variables": [
+      "Pressure",
+      "RunTime",
+      "Pump"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Pressure",
+        "op": "GT",
+        "value": 13
+      },
+      {
+        "var": "RunTime",
+        "op": "GT",
+        "value": "T#6m"
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "timers_03",
+    "category": "timers",
+    "input": "Start valve when pressure > 14 and stop valve when runtime > T#7m",
+    "expected_variables": [
+      "Pressure",
+      "RunTime",
+      "Valve"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Pressure",
+        "op": "GT",
+        "value": 14
+      },
+      {
+        "var": "RunTime",
+        "op": "GT",
+        "value": "T#7m"
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "timers_04",
+    "category": "timers",
+    "input": "Start motor when pressure > 15 and stop motor when runtime > T#8m",
+    "expected_variables": [
+      "Pressure",
+      "RunTime",
+      "Motor"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Pressure",
+        "op": "GT",
+        "value": 15
+      },
+      {
+        "var": "RunTime",
+        "op": "GT",
+        "value": "T#8m"
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "timers_05",
+    "category": "timers",
+    "input": "Start pump when pressure > 16 and stop pump when runtime > T#9m",
+    "expected_variables": [
+      "Pressure",
+      "RunTime",
+      "Pump"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Pressure",
+        "op": "GT",
+        "value": 16
+      },
+      {
+        "var": "RunTime",
+        "op": "GT",
+        "value": "T#9m"
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "timers_06",
+    "category": "timers",
+    "input": "Start valve when pressure > 17 and stop valve when runtime > T#10m",
+    "expected_variables": [
+      "Pressure",
+      "RunTime",
+      "Valve"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Pressure",
+        "op": "GT",
+        "value": 17
+      },
+      {
+        "var": "RunTime",
+        "op": "GT",
+        "value": "T#10m"
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "timers_07",
+    "category": "timers",
+    "input": "Start motor when pressure > 18 and stop motor when runtime > T#11m",
+    "expected_variables": [
+      "Pressure",
+      "RunTime",
+      "Motor"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Pressure",
+        "op": "GT",
+        "value": 18
+      },
+      {
+        "var": "RunTime",
+        "op": "GT",
+        "value": "T#11m"
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "timers_08",
+    "category": "timers",
+    "input": "Start pump when pressure > 19 and stop pump when runtime > T#12m",
+    "expected_variables": [
+      "Pressure",
+      "RunTime",
+      "Pump"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Pressure",
+        "op": "GT",
+        "value": 19
+      },
+      {
+        "var": "RunTime",
+        "op": "GT",
+        "value": "T#12m"
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "timers_09",
+    "category": "timers",
+    "input": "Start valve when pressure > 20 and stop valve when runtime > T#13m",
+    "expected_variables": [
+      "Pressure",
+      "RunTime",
+      "Valve"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Pressure",
+        "op": "GT",
+        "value": 20
+      },
+      {
+        "var": "RunTime",
+        "op": "GT",
+        "value": "T#13m"
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  },
+  {
+    "case_id": "timers_10",
+    "category": "timers",
+    "input": "Start motor when pressure > 21 and stop motor when runtime > T#14m",
+    "expected_variables": [
+      "Pressure",
+      "RunTime",
+      "Motor"
+    ],
+    "expected_conditions": [
+      {
+        "var": "Pressure",
+        "op": "GT",
+        "value": 21
+      },
+      {
+        "var": "RunTime",
+        "op": "GT",
+        "value": "T#14m"
+      }
+    ],
+    "expected_logic": {
+      "has_on": true,
+      "has_off": true
+    }
+  }
+]

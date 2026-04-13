@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# ML / Model files
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# HuggingFace cache
+.cache/
+huggingface/
+~/.cache/huggingface/
+
+# Training outputs
+logic2plc/training/output/
+logic2plc/training/checkpoints/
+
+# MLflow
+mlruns/
+logic2plc/eval/artifacts/
+mlflow.db
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
